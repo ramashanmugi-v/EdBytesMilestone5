@@ -1,0 +1,14 @@
+D:\downloads\task-jvd-04-catalogue-20261208>javac ticket_queue.java self_check.java
+
+D:\downloads\task-jvd-04-catalogue-20261208>java SelfCheck
+Self-check for TicketQueue
+
+PASS  A new queue is empty
+PASS  Size is 1 after one add
+PASS  First added ticket is served first
+PASS  Size decreases after next()
+PASS  Adding sixth ticket to full queue
+PASS  Blank ticket is rejected
+PASS  next() on empty queue
+
+7 passed, 0 failed, 7 checks in total.
